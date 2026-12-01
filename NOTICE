@@ -1,0 +1,5 @@
+Copyright MakeMyTechnology. The first-party source in this release is available under GPL-3.0-only. See LICENSE. Dependencies and externally authored materials retain their own terms.
+
+Bootstrap, Bootstrap Icons and bundled Popper use the MIT notices in LICENSES/. Protocol bindings implement 3GPP or O-RAN interfaces. Applicable upstream notices are retained. External specification documents and private deployment records are excluded.
+
+The A1 policy schemas under codecs/api/jsonschema/a1td are copyright O-RAN ALLIANCE e.V. and carry the Standards Collaboration Copyright License 1.0 supplied in LICENSES/.
